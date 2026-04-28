@@ -1,0 +1,26 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Generated outputs
+outputs/figures/*
+!outputs/figures/.gitkeep
+
+# Archives and media
+*.rar
+*.zip
+*.7z
+*.mkv
+*.mp4
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

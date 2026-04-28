@@ -1,0 +1,29 @@
+aggiustare il tutto nel notebook e organizzare meglio la parte grafica
+
+
+--PER APRILE
+DEFINIRE OBIETTIVO BUSINESS
+magari analizzare per una singola compagnia o per compagnie di una determinata area geografica le informazioni
+piu utili, magari portando qualche altra informazione in piu poteva scaturirne qualcosa di piu significativo.
+
+
+
+-creare presentazione con specifica delle colonne e altre info utili
+
+-aggiungere la dimensione temporale come attivita di analisi sia nel cluster che nella
+ visualizzazione (parzialmente aggiunta)
+ si aspettva dei pattern di natura stagionale, cio che non è avvenuto.
+
+esempio è una regola di associazione, chi viaggia con low fare sbarca al terminal 3,o chi viaggia con una determinata
+compagnia sbarca a un terminal preciso.
+
+-clustering stagionali delle compagnie che operano sull' aereoporto,analisi comparativa su un singolo periodo
+per esempio GEN-2010 vs GEN-2009 mettendo a confronti stessi mesi di anni differenti.
+
+
+RELAZIONI
+-migliorare le info derivanti dall' algoritmo a priori in particolare lui si aspettava :
+se è [Low Fare]-->[US,Domestic,Terminal 1]
+
+
+insomma altre info rilevanti circa l'area di atterraggio dell' aereo per determinati periodi di tempo o compagnie.
